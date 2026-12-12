@@ -31,4 +31,4 @@ g++ "project-1.4.cpp" -o "project-1.4.exe"
 
 Run the executable:
 
-./project-1.4.cpp
+./project-1.4.exe
